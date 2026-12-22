@@ -1,27 +1,48 @@
-*,
-*::before,
-*::after {
-    box-sizing: border-box;
+@font-face {
+  : swap;
+        font-family: 'Playpen Sans';
+        font-style: normal;
+        font-weight: 400;
+        src: url('./fonts/playpen-sans-v22-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+    }
+
+:root {
+        --couleur-principale: steelblue;
+        --couleur-fond: rgba(70, 130, 180, 0.1);
+    }
+
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+
+    body {
+        font-family: 'Playpen Sans', sans-serif;
+        font-size: 1.125rem;
+        line-height: 1.5;
+        color: darkslategray;
+        background-color: whitesmoke;
+    }
+
+    img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+    }
+
+header, footer {
+    background-color: var(--couleur-principale);
 }
 
-body {
-    font-family: system-ui, sans-serif;
-    font-size: 1.125rem;
-    line-height: 1.5;
-    color: darkslategray;
-    background-color: whitesmoke;
+h1{
+    color: var(--couleur-fond);
 }
+    a {
+        color: steelblue;
+    }
 
-img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-}
-
-a {
-    color: steelblue;
-}
-
-a:hover {
-    color: midnightblue;
-}
+    a:hover {
+        color: midnightblue;
+    }
