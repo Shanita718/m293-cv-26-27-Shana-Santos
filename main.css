@@ -7,8 +7,9 @@
     }
 
 :root {
-        --couleur-principale: steelblue;
-        --couleur-fond: rgba(70, 130, 180, 0.1);
+        --couleur-lien: #ffff;
+        --couleur-principale: #D14226;
+        --couleur-fond: rgba(97, 27, 27, 1);
     }
 
     *,
@@ -33,11 +34,11 @@
     }
 
     a {
-        color: steelblue;
+        color: #681C0D;
     }
 
     a:hover {
-        color: midnightblue;
+        color: whitesmoke;
     }
 
 header, footer {
@@ -68,5 +69,6 @@ nav a{
 }
 
 nav a:hover{
-    color:var(--couleur-principale);
+    text-decoration: none;
+    color:var(--couleur-lien);
 }
